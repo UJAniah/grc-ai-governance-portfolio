@@ -1,5 +1,3 @@
-# grc-ai-governance-portfolio
-
 # GRC and AI Governance Portfolio
 
 I am a GRC and AI compliance professional with 7 years of compliance experience, including 4+ years in security GRC. My work covers AI governance, third-party risk, and control testing.
